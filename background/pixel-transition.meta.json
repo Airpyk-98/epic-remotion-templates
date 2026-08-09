@@ -1,0 +1,13 @@
+{
+  "name": "Pixel Transition",
+  "slug": "pixel-transition",
+  "category": "Background",
+  "subtitle": "Pixelated grid reveal transition for scene changes",
+  "description": [
+    "Divides the frame into a grid of pixel blocks that fill in progressively using interpolate(), creating a retro-inspired mosaic reveal. Use between two Sequences as a scene transition, or on its own as a stylised content reveal for gaming, tech, or creative content.",
+    "Customise grid size, fill order, color palette, and transition speed. Built with pure Remotion hooks and inline styles for deterministic rendering across preview and server-side output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/pixel-transition",
+  "timing": {},
+  "props": {}
+}

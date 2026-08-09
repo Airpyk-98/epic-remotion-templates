@@ -1,0 +1,13 @@
+{
+  "name": "Card Flip",
+  "slug": "card-flip",
+  "category": "Content Animation",
+  "subtitle": "3D card flip animation for product showcases and reveals",
+  "description": [
+    "Rotates a card 180 degrees on the Y-axis using CSS perspective and rotateY driven by interpolate(), revealing back-face content halfway through. Use it for before/after reveals, product feature highlights, flashcard-style education content, or any scene that needs a dramatic content swap.",
+    "Front and back content are separate React elements, so you can put any layout on either side. Flip speed, perspective depth, and card dimensions are all configurable through props."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/card-flip",
+  "timing": {},
+  "props": {}
+}

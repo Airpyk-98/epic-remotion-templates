@@ -1,0 +1,13 @@
+{
+  "name": "Liquid Wave",
+  "slug": "liquid-wave",
+  "category": "Background",
+  "subtitle": "Animated SVG wave background for video scenes",
+  "description": [
+    "Generates smooth, flowing SVG wave shapes that undulate over time using useCurrentFrame() and Math.sin() at multiple frequencies. Use it as a full-screen background layer, a section divider, or an ambient texture underneath other content.",
+    "Wave colors, amplitude, frequency, and speed are all configurable. The animation loops seamlessly and uses only Remotion hooks \u2014 no CSS animations \u2014 so it renders identically in browser preview and server-side video output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/liquid-wave",
+  "timing": {},
+  "props": {}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Animated Text",
+  "slug": "animated-text",
+  "category": "Text",
+  "subtitle": "Character-by-character text reveal for titles and captions",
+  "description": [
+    "Reveals text one character at a time using useCurrentFrame() and interpolate() to control per-character opacity and vertical offset. A versatile building block for title cards, opening sequences, or any scene that needs text to appear progressively.",
+    "Customise reveal speed, direction, font size, and color. The frame-based approach means timing is precise and deterministic, rendering consistently across browser preview and server-side video output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/animated-text",
+  "timing": {},
+  "props": {}
+}

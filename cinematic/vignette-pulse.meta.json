@@ -1,0 +1,13 @@
+{
+  "name": "Vignette Pulse",
+  "slug": "vignette-pulse",
+  "category": "Cinematic",
+  "subtitle": "Pulsing vignette overlay for mood and atmosphere",
+  "description": [
+    "Renders a radial-gradient vignette (darkened edges) whose intensity pulses between subtle and strong using Math.sin() on useCurrentFrame(). Layer over any scene to add mood, focus attention toward the centre, or create tension.",
+    "Pulse speed, min/max intensity, and vignette shape are configurable. The component is a pure overlay \u2014 it positions itself absolutely over child content with pointer-events: none, so it composes cleanly with any scene."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/vignette-pulse",
+  "timing": {},
+  "props": {}
+}

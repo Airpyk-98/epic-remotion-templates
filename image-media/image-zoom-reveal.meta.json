@@ -1,0 +1,13 @@
+{
+  "name": "Image Zoom Reveal",
+  "slug": "image-zoom-reveal",
+  "category": "Image & Media",
+  "subtitle": "Zoom-out focus-pull reveal for hero images and featured content",
+  "description": [
+    "Content starts zoomed in (scale 2) and blurred (filter: blur(10px)), then zooms out to normal (scale 1) and deblurs to sharp using interpolate(). Creates a dramatic focus-pull zoom reveal for hero images or featured content.",
+    "Zoom range, blur intensity, and reveal speed are configurable. The combined zoom + deblur mimics a camera rack-focus, adding cinematic depth to any image or content reveal moment."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/image-zoom-reveal",
+  "timing": {},
+  "props": {}
+}

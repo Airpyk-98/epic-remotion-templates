@@ -1,0 +1,13 @@
+{
+  "name": "Image Comparison Slider",
+  "slug": "image-comparison-slider",
+  "category": "Image & Media",
+  "subtitle": "Before/after sliding comparison for visual transformations",
+  "description": [
+    "Renders a before/after comparison with a vertical divider that sweeps from left to right using interpolate(). The left side shows 'Before' content (desaturated) and the right shows 'After' content (vibrant). A circular handle rides the divider line.",
+    "Before/after content, divider speed, and styling are configurable. Use for photo editing demos, design iterations, renovation reveals, or any visual transformation that benefits from a direct side-by-side comparison."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/image-comparison-slider",
+  "timing": {},
+  "props": {}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Film Burn",
+  "slug": "film-burn",
+  "category": "Cinematic",
+  "subtitle": "Warm light leak overlay for vintage film transitions",
+  "description": [
+    "Renders 2-3 overlapping radial gradients in warm tones (orange, amber, white) that shift position and opacity over time using Math.sin(), simulating a film burn / light leak. The effect peaks mid-animation then fades \u2014 ideal for transition punctuation or vintage aesthetics.",
+    "Burn intensity, color warmth, and timing are configurable. The semi-transparent overlay composites on top of any scene content. Use between scenes or layered over footage for an organic, analog-film feel."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/film-burn",
+  "timing": {},
+  "props": {}
+}

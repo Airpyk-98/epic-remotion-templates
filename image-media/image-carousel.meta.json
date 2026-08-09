@@ -1,0 +1,13 @@
+{
+  "name": "Image Carousel",
+  "slug": "image-carousel",
+  "category": "Image & Media",
+  "subtitle": "Horizontal sliding image carousel with centre focus",
+  "description": [
+    "Three images slide horizontally with the centre image large and fully visible while side images are smaller and faded. Images shift position continuously using interpolate() on translateX, creating a looping carousel effect.",
+    "Image count, slide speed, and content are configurable. Use for product showcases, portfolio scrolls, or any content that needs to cycle through multiple items with a clear centre-stage focus."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/image-carousel",
+  "timing": {},
+  "props": {}
+}

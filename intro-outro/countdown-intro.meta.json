@@ -1,0 +1,13 @@
+{
+  "name": "Countdown Intro",
+  "slug": "countdown-intro",
+  "category": "Intro & Outro",
+  "subtitle": "Circular countdown ring with 3-2-1-GO for video openings",
+  "description": [
+    "Renders an SVG countdown ring that depletes as numbers 3, 2, 1 count down, followed by a 'GO!' pop using spring() scale. The ring uses stroke-dasharray that reduces per second, driven by useCurrentFrame() and Math.floor().",
+    "Countdown start, ring colors, and GO text are configurable. A focused, minimal countdown scene that builds anticipation \u2014 suited for race starts, challenge videos, tutorial openings, or any content that benefits from a dramatic lead-in."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/countdown-intro",
+  "timing": {},
+  "props": {}
+}

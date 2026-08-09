@@ -1,0 +1,13 @@
+{
+  "name": "Logo Fade Reveal",
+  "slug": "logo-fade-reveal",
+  "category": "Logo & Branding",
+  "subtitle": "Fade-and-scale logo entrance for brand intros",
+  "description": [
+    "Fades a logo in while scaling it from 0.8x to 1x using spring() for a subtle, polished brand reveal. A company name or tagline fades in on a slight delay below the logo. Use as the opening or closing frame of any branded video.",
+    "Replace the placeholder logo shape with your own SVG, image, or React component. Spring config, delay timing, and text content are configurable. The spring physics create natural motion that avoids the mechanical feel of linear fades."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-fade-reveal",
+  "timing": {},
+  "props": {}
+}

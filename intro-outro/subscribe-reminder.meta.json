@@ -1,0 +1,13 @@
+{
+  "name": "Subscribe Reminder",
+  "slug": "subscribe-reminder",
+  "category": "Intro & Outro",
+  "subtitle": "Floating subscribe overlay for mid-video engagement prompts",
+  "description": [
+    "Slides a small pill-shaped overlay card in from the bottom-right corner using spring(), containing a bell icon, 'Subscribe' text, and channel name. The bell icon pulses for attention. Styled as a YouTube-style floating reminder.",
+    "Text, position, and animation timing are configurable. Use as a mid-video overlay to prompt engagement without interrupting the main content flow. The small, unobtrusive design composites cleanly over any scene."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/subscribe-reminder",
+  "timing": {},
+  "props": {}
+}

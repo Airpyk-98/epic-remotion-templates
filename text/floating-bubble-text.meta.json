@@ -1,0 +1,13 @@
+{
+  "name": "Floating Text Chip",
+  "slug": "floating-bubble-text",
+  "category": "Text",
+  "subtitle": "Floating label chip animation for overlays and callouts",
+  "description": [
+    "A small text chip that floats upward with a gentle sine-wave wobble, built entirely with useCurrentFrame() and Math.sin(). Ideal for floating labels, callout tags, or ambient text overlays in product demos and explainer videos.",
+    "The chip's float speed, amplitude, and text content are all configurable. Because it uses only Remotion's frame-based math, the animation is fully deterministic and renders consistently in both preview and server-side output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/floating-bubble-text",
+  "timing": {},
+  "props": {}
+}

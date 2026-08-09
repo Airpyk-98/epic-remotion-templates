@@ -1,0 +1,13 @@
+{
+  "name": "Logo Scale Rotate",
+  "slug": "logo-scale-rotate",
+  "category": "Logo & Branding",
+  "subtitle": "Spinning scale entrance for dynamic logo reveals",
+  "description": [
+    "Scales a logo from 0 to 1 while rotating 360 degrees using spring(), creating a dynamic spinning entrance. After settling, a subtle glow pulse using Math.sin() adds ambient life. Company name slides up from below.",
+    "Rotation count, spring config, and glow intensity are configurable. The spin entrance is high-energy and attention-grabbing \u2014 suited for gaming brands, sports content, or any intro that needs maximum visual impact."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-scale-rotate",
+  "timing": {},
+  "props": {}
+}

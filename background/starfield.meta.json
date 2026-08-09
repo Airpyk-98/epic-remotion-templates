@@ -1,0 +1,13 @@
+{
+  "name": "Starfield",
+  "slug": "starfield",
+  "category": "Background",
+  "subtitle": "Flying-through-space starfield background for sci-fi and tech",
+  "description": [
+    "Renders ~80 stars as small circles that move outward from the centre of the frame, growing slightly as they approach the edges to simulate flying through space. Star positions use deterministic index-based seeding \u2014 not Math.random() \u2014 for consistent server-side rendering.",
+    "Star count, speed, and size range are configurable. The hyperdrive starfield effect is perfect for sci-fi intros, tech content backgrounds, or any scene that needs a sense of forward motion and depth."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/starfield",
+  "timing": {},
+  "props": {}
+}

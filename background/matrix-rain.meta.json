@@ -1,0 +1,13 @@
+{
+  "name": "Matrix Rain",
+  "slug": "matrix-rain",
+  "category": "Background",
+  "subtitle": "Falling code rain background effect for tech videos",
+  "description": [
+    "Renders columns of falling characters that cycle through random glyphs each frame, recreating the iconic digital rain effect. Built with useCurrentFrame() and useVideoConfig() for frame-perfect column timing. Use as a full-screen background behind titles, intros, or tech-themed content.",
+    "Adjust character set, column density, fall speed, and color. The effect is fully deterministic \u2014 every frame produces the same output \u2014 making it safe for server-side rendering and reproducible across runs."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/matrix-rain",
+  "timing": {},
+  "props": {}
+}

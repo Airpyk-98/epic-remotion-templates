@@ -1,0 +1,13 @@
+{
+  "name": "Logo Typewriter",
+  "slug": "logo-typewriter",
+  "category": "Logo & Branding",
+  "subtitle": "Typewriter-style brand name reveal with logo icon",
+  "description": [
+    "Logo icon appears first via spring() scale, then the company name types out letter by letter beside it with a blinking cursor. Combines icon animation with typewriter text for a minimal, clean brand reveal.",
+    "Company name, typing speed, and icon content are configurable. The cursor blinks using Math.floor(frame/15) % 2 for a natural rhythm. Suited for tech brands, developer tools, or any brand that wants a clean, code-inspired aesthetic."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-typewriter",
+  "timing": {},
+  "props": {}
+}

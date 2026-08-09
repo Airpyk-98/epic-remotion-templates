@@ -1,0 +1,13 @@
+{
+  "name": "Bounce Text",
+  "slug": "bounce-text",
+  "category": "Text",
+  "subtitle": "Spring bounce entrance animation for video titles",
+  "description": [
+    "Drops text in from above with a spring-based bounce using spring() from Remotion, giving titles and headings an energetic entrance. The bounce physics \u2014 overshoot, settle, and damping \u2014 are controlled through spring config for a natural feel.",
+    "Use this for intro titles, section headers, or any moment that needs impact. Compose it inside a Sequence with other scenes for a complete video. Adjustable text, colors, and spring parameters via props."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/bounce-text",
+  "timing": {},
+  "props": {}
+}

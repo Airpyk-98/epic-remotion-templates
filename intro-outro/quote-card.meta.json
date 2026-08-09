@@ -1,0 +1,13 @@
+{
+  "name": "Quote Card",
+  "slug": "quote-card",
+  "category": "Intro & Outro",
+  "subtitle": "Animated quotation card with attribution for video scenes",
+  "description": [
+    "Renders a large opening quotation mark that fades in first, followed by quote text with a fade reveal, then an attribution line that slides in from the right. Creates an elegant, editorial quote moment.",
+    "Quote text, attribution, and styling are configurable. Use for inspirational moments, testimonial segments, expert quotes, or any video that needs a pause for a meaningful statement."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/quote-card",
+  "timing": {},
+  "props": {}
+}

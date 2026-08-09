@@ -1,0 +1,13 @@
+{
+  "name": "Gradient Shift",
+  "slug": "gradient-shift",
+  "category": "Background",
+  "subtitle": "Slowly shifting ambient gradient background for video scenes",
+  "description": [
+    "Renders a full-screen gradient that smoothly shifts colors over time using Math.sin() at different phase offsets on useCurrentFrame(). The gradient cycles through deep blues, purples, and teals for a subtle, ambient background motion.",
+    "Color range, shift speed, and gradient angle are configurable. The slow, continuous motion adds visual life to static scenes without distracting from foreground content. Loops seamlessly for any duration."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/gradient-shift",
+  "timing": {},
+  "props": {}
+}

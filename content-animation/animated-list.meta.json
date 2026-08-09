@@ -1,0 +1,13 @@
+{
+  "name": "Animated List",
+  "slug": "animated-list",
+  "category": "Content Animation",
+  "subtitle": "Staggered list item entrance for tutorials and presentations",
+  "description": [
+    "Reveals list items one by one with staggered fade-and-slide animations driven by interpolate() and per-item delay offsets. A ready-made scene for feature lists, step-by-step tutorials, agenda slides, or any content that benefits from sequential item reveals.",
+    "List items, stagger delay, slide direction, and styles are all customisable through props. The component is a self-contained Remotion scene that composes cleanly inside any Sequence."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/animated-list",
+  "timing": {},
+  "props": {}
+}

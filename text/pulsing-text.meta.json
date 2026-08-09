@@ -1,0 +1,13 @@
+{
+  "name": "Pulsing Text",
+  "slug": "pulsing-text",
+  "category": "Text",
+  "subtitle": "Looping pulse scale effect for emphasis text in video",
+  "description": [
+    "Applies a continuous scale pulse to text using a sine wave driven by useCurrentFrame(), creating a breathing rhythm that draws attention without overwhelming the scene. Perfect for highlighting key words, prices, or stats that need to stand out.",
+    "Adjust pulse intensity, speed, and color to match your project. The effect loops seamlessly, making it suitable for background text, looping social ads, or any scene that needs subtle continuous motion."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/pulsing-text",
+  "timing": {},
+  "props": {}
+}

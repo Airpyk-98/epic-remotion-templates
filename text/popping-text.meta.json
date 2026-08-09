@@ -1,0 +1,13 @@
+{
+  "name": "Popping Scale Text",
+  "slug": "popping-text",
+  "category": "Text",
+  "subtitle": "Spring-based scale pop text animation for video scenes",
+  "description": [
+    "Renders text that scales from 0 to full size with a spring overshoot, giving each word a punchy entrance. Built with spring() and useCurrentFrame() so the physics feel natural and the timing stays frame-accurate across any FPS.",
+    "Use this as a title card, section header, or call-to-action scene. Adjust spring config (damping, mass, stiffness) and font styles through props to match your brand."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/popping-text",
+  "timing": {},
+  "props": {}
+}

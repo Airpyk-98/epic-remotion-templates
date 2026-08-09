@@ -1,0 +1,13 @@
+{
+  "name": "Fade Through Black",
+  "slug": "fade-through-black",
+  "category": "Transition",
+  "subtitle": "Fade-to-black scene transition for clean segment breaks",
+  "description": [
+    "Fades the current scene to full black, then fades the next scene in from black \u2014 the standard cinematic dip-to-black transition. Opacity is driven by interpolate() across two phases: scene A fades out in the first half, scene B fades in in the second half.",
+    "Place this component between two Sequences to create a clean break. Transition duration and midpoint hold time are configurable. The frame-based approach ensures the transition is sample-accurate regardless of playback environment."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/fade-through-black",
+  "timing": {},
+  "props": {}
+}

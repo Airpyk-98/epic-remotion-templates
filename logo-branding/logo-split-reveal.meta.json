@@ -1,0 +1,13 @@
+{
+  "name": "Logo Split Reveal",
+  "slug": "logo-split-reveal",
+  "category": "Logo & Branding",
+  "subtitle": "Logo splitting open from centre for dramatic brand reveals",
+  "description": [
+    "Splits a logo into left and right halves that expand outward from the centre using interpolate() on width and translateX, revealing the full logo as the halves separate. Company name fades in below after the reveal.",
+    "Split direction, reveal speed, and logo content are configurable. The curtain-opening effect creates a dramatic, theatrical brand entrance \u2014 suited for premium brands, event intros, or product launches."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-split-reveal",
+  "timing": {},
+  "props": {}
+}

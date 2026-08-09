@@ -1,0 +1,13 @@
+{
+  "name": "Chapter Title",
+  "slug": "chapter-title",
+  "category": "Intro & Outro",
+  "subtitle": "Animated chapter title card for episodic and long-form video",
+  "description": [
+    "Renders 'Chapter 1' with a large number that scales in via spring(), a subtitle that fades in below, and thin horizontal lines that extend outward from centre using interpolate() on width. A clean, editorial chapter-break scene.",
+    "Chapter number, subtitle text, and line styling are configurable. Use between major sections of long-form video, course content, podcast episodes, or any serial content that benefits from clear segment markers."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/chapter-title",
+  "timing": {},
+  "props": {}
+}

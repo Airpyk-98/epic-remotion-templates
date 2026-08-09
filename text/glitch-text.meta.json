@@ -1,0 +1,13 @@
+{
+  "name": "Glitch Text",
+  "slug": "glitch-text",
+  "category": "Text",
+  "subtitle": "RGB split glitch text effect for tech and gaming videos",
+  "description": [
+    "Creates a digital distortion effect by rendering three offset copies of the text in red, green, and blue channels with randomized displacement driven by useCurrentFrame(). The offsets decay over time, settling into clean readable text \u2014 perfect for tech intros, gaming content, or cyberpunk-themed scenes.",
+    "Control glitch intensity, decay speed, and text content through props. Uses only Remotion hooks and inline styles \u2014 no CSS keyframes or third-party animation libraries \u2014 so it renders identically in preview and server-side output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/glitch-text",
+  "timing": {},
+  "props": {}
+}

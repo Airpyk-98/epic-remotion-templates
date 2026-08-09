@@ -1,0 +1,13 @@
+{
+  "name": "Spotlight Reveal",
+  "slug": "spotlight-reveal",
+  "category": "Cinematic",
+  "subtitle": "Expanding circle reveal for dramatic content unveils",
+  "description": [
+    "Reveals content through an expanding circular clip-path that grows from the centre outward using interpolate() on the circle radius. Creates an iris/spotlight effect commonly used in film for dramatic reveals, scene openings, or focusing attention on a key element.",
+    "Reveal speed, final radius, and centre point are configurable. A subtle radial glow at the expanding edge adds polish. The clip-path approach means any content placed inside \u2014 text, images, charts \u2014 gets the reveal treatment automatically."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/spotlight-reveal",
+  "timing": {},
+  "props": {}
+}

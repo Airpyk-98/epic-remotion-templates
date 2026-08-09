@@ -1,0 +1,13 @@
+{
+  "name": "Letterbox Reveal",
+  "slug": "letterbox-reveal",
+  "category": "Cinematic",
+  "subtitle": "Cinematic letterbox bars opening to reveal content",
+  "description": [
+    "Black bars covering the full screen retract to cinematic letterbox proportions using interpolate(), revealing the content underneath. The bars animate from 50% coverage each down to ~12%, creating the classic film-opening effect.",
+    "Bar retraction speed and final letterbox ratio are configurable. Use as the opening moment of any video to set a cinematic tone, or pair with title text underneath for a dramatic reveal sequence."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/letterbox-reveal",
+  "timing": {},
+  "props": {}
+}

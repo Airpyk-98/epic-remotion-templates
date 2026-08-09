@@ -1,0 +1,13 @@
+{
+  "name": "Logo Stroke Draw",
+  "slug": "logo-stroke-draw",
+  "category": "Logo & Branding",
+  "subtitle": "SVG stroke drawing animation for logo line reveals",
+  "description": [
+    "Draws an SVG logo outline (hexagon + inner triangle) by animating stroke-dashoffset from full length to 0 using interpolate(). After the outline completes, the fill fades in. Creates a hand-drawn reveal effect.",
+    "SVG paths, stroke color, draw speed, and fill timing are configurable. The stroke-draw technique works with any SVG shape, making it adaptable to real logo outlines. A premium reveal style suited for clean, modern brands."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-stroke-draw",
+  "timing": {},
+  "props": {}
+}

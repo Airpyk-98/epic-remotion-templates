@@ -1,0 +1,13 @@
+{
+  "name": "Whip Pan",
+  "slug": "whip-pan",
+  "category": "Cinematic",
+  "subtitle": "Fast horizontal whip pan transition with motion blur",
+  "description": [
+    "Translates content A quickly to the left while content B enters from the right, with horizontal stretch (scaleX) applied during the fast movement to simulate motion blur. Uses interpolate() with tight frame ranges for the snappy whip-pan effect.",
+    "Pan speed and stretch amount are configurable. The whip pan is a high-energy transition suited for action content, fast-paced edits, or any moment that needs abrupt but stylish scene changes."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/whip-pan",
+  "timing": {},
+  "props": {}
+}

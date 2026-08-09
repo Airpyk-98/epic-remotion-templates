@@ -1,0 +1,13 @@
+{
+  "name": "Line Chart",
+  "slug": "line-chart",
+  "category": "Charts & Data",
+  "subtitle": "Animated SVG line chart for trends and time-series data",
+  "description": [
+    "Draws an SVG polyline from left to right using animated stroke-dashoffset, with data point circles appearing as the line reaches them. Use for revenue trends, user growth, time-series data, or any metric that changes over a continuous axis.",
+    "Data points, line color, point color, axis labels, and chart title are configurable. The drawing animation uses interpolate() for smooth left-to-right reveal, and each data point fades in on a staggered delay for a polished sequential effect."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/line-chart",
+  "timing": {},
+  "props": {}
+}

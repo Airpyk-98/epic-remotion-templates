@@ -1,0 +1,13 @@
+{
+  "name": "Rotating Carousel",
+  "slug": "rotating-carousel",
+  "category": "Content Animation",
+  "subtitle": "3D rotating card carousel for features and product showcases",
+  "description": [
+    "Rotates four cards through front, side, and back positions using translateX, scale, and opacity driven by useCurrentFrame(), creating a continuous 3D carousel effect. The front card is large and fully opaque while side cards shrink and fade.",
+    "Card content, rotation speed, and card count are configurable. Use for feature highlights, testimonial rotations, product showcases, or any content that benefits from cycling through multiple items in a visually engaging loop."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/rotating-carousel",
+  "timing": {},
+  "props": {}
+}

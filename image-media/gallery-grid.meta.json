@@ -1,0 +1,13 @@
+{
+  "name": "Gallery Grid",
+  "slug": "gallery-grid",
+  "category": "Image & Media",
+  "subtitle": "Staggered 2x3 image grid reveal for portfolio and product showcase",
+  "description": [
+    "Renders a 2x3 grid of image placeholders that appear with staggered spring() animations \u2014 top-left first, bottom-right last. Each cell scales up from 0.8 to 1 with different gradient colors for visual variety.",
+    "Grid dimensions, stagger timing, and cell content are configurable. Use for portfolio showcases, product line reveals, team introductions, or any content that presents multiple items in an organised grid layout."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/gallery-grid",
+  "timing": {},
+  "props": {}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Lower Third",
+  "slug": "lower-third",
+  "category": "Intro & Outro",
+  "subtitle": "Broadcast-style lower third overlay with name and title",
+  "description": [
+    "Slides a news-style name/title bar in from the left at the bottom third of the screen using spring() on translateX. An accent line slides in first, followed by the main bar with a blue left-edge highlight. Use for speaker identification, interview labels, or any informational overlay.",
+    "Name, title, accent color, and bar styling are configurable. The component positions itself at the bottom of the frame, making it a true overlay \u2014 layer it on top of any existing scene content without layout changes."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/lower-third",
+  "timing": {},
+  "props": {}
+}

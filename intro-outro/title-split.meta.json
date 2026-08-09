@@ -1,0 +1,13 @@
+{
+  "name": "Title Split",
+  "slug": "title-split",
+  "category": "Intro & Outro",
+  "subtitle": "Split-text title card with outline and fill typography",
+  "description": [
+    "Splits a title into top and bottom halves \u2014 the top slides down, the bottom slides up using spring(), meeting in centre. Top text is rendered in outline style (border, no fill), bottom in filled white, creating a typographic contrast.",
+    "Top text, bottom text, and spring config are configurable. The split-and-meet animation with mixed typography creates a bold, modern intro card suited for creative content, fashion, music videos, or any brand-forward opening."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/title-split",
+  "timing": {},
+  "props": {}
+}

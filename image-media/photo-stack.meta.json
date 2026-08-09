@@ -1,0 +1,13 @@
+{
+  "name": "Photo Stack",
+  "slug": "photo-stack",
+  "category": "Image & Media",
+  "subtitle": "Stacked photo reveal with rotation offsets for galleries",
+  "description": [
+    "Reveals three overlapping photo frames one at a time using staggered spring() animations, each with a slight rotation offset (-5, 0, +5 degrees) for a casual stacked-photos look. Use for image galleries, portfolio highlights, or team introductions.",
+    "Frame count, rotation angles, image content, and reveal timing are configurable. White borders and drop shadows create depth. The sequential reveal builds visual interest as each photo lands on the stack."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/photo-stack",
+  "timing": {},
+  "props": {}
+}

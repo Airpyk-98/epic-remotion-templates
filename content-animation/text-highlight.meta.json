@@ -1,0 +1,13 @@
+{
+  "name": "Text Highlight",
+  "slug": "text-highlight",
+  "category": "Content Animation",
+  "subtitle": "Sequential word highlighting for emphasis and callouts",
+  "description": [
+    "Renders a sentence where individual words get highlighted sequentially with a colored background that grows behind each word using interpolate() on width. Previously highlighted words keep their highlight, building up a fully highlighted phrase.",
+    "Words, highlight color, and timing are configurable. Use for key message emphasis, call-to-action reveals, or educational content where specific words need to stand out. The growing highlight creates a marker-pen drawing effect."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/text-highlight",
+  "timing": {},
+  "props": {}
+}

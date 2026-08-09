@@ -1,0 +1,13 @@
+{
+  "name": "Logo Spin Reveal",
+  "slug": "logo-spin-reveal",
+  "category": "Logo & Branding",
+  "subtitle": "3D Y-axis spin logo animation for dramatic brand entrances",
+  "description": [
+    "Rotates a logo from 90 degrees (edge-on) to 0 degrees (face-on) on the Y-axis using spring() with CSS perspective, creating a dramatic 3D reveal. Company name text slides up from below after the spin settles.",
+    "Replace the placeholder shape with your logo. Perspective depth, spring config, and text content are configurable. The 3D rotation uses CSS transforms \u2014 no WebGL \u2014 so it works in all rendering environments including server-side."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-spin-reveal",
+  "timing": {},
+  "props": {}
+}

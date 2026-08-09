@@ -1,0 +1,13 @@
+{
+  "name": "Zoom Through",
+  "slug": "zoom-through",
+  "category": "Transition",
+  "subtitle": "Zoom-in/zoom-out transition for immersive scene changes",
+  "description": [
+    "Scene A zooms in (scale 1 to 3 with fade) then Scene B zooms out (scale 3 to 1 with fade in), creating the illusion of flying through Scene A and arriving at Scene B. Uses interpolate() for coordinated scale and opacity.",
+    "Zoom range and timing are configurable. The zoom-through creates a sense of depth and forward motion between scenes \u2014 ideal for travel content, product deep-dives, or any narrative that benefits from a journey metaphor."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/zoom-through",
+  "timing": {},
+  "props": {}
+}

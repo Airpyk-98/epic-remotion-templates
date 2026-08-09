@@ -1,0 +1,13 @@
+{
+  "name": "Masonry Gallery",
+  "slug": "masonry-gallery",
+  "category": "Image & Media",
+  "subtitle": "Staggered masonry grid layout for dynamic image galleries",
+  "description": [
+    "Renders a 3-column masonry layout with blocks of varying heights that appear with staggered spring() animations. Each block uses a different gradient color from the palette for visual variety. The staggered heights create a Pinterest-style organic grid.",
+    "Block count, column count, and content are configurable. Use for portfolio galleries, mood boards, inspiration collections, or any content that presents many visual items in a dynamic, non-uniform grid."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/masonry-gallery",
+  "timing": {},
+  "props": {}
+}

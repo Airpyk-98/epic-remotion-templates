@@ -1,0 +1,13 @@
+{
+  "name": "Progress Steps",
+  "slug": "progress-steps",
+  "category": "Content Animation",
+  "subtitle": "Animated step indicator for timelines and process flows",
+  "description": [
+    "Renders a horizontal step indicator with circles connected by lines, where each step fills in sequence using interpolate() \u2014 the circle fills with color, the connecting line draws, and the active step pulses via spring(). Use for project timelines, onboarding flows, or process explanations.",
+    "Step labels, count, and colors are configurable. The sequential animation naturally guides the viewer through each stage, making it ideal for tutorial videos, roadmap presentations, or any content showing a multi-step process."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/progress-steps",
+  "timing": {},
+  "props": {}
+}

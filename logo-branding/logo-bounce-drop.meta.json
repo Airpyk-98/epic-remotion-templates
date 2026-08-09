@@ -1,0 +1,13 @@
+{
+  "name": "Logo Bounce Drop",
+  "slug": "logo-bounce-drop",
+  "category": "Logo & Branding",
+  "subtitle": "Logo dropping from above with spring bounce landing",
+  "description": [
+    "Drops a logo from above (translateY -200 to 0) with spring() bounce physics and a brief squash-and-stretch on landing (scaleX widens, scaleY compresses). Company name fades in below after the bounce settles.",
+    "Drop height, spring config, and squash intensity are configurable. The playful bounce landing adds personality to brand reveals \u2014 suited for casual brands, gaming content, or any intro that wants energetic motion."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-bounce-drop",
+  "timing": {},
+  "props": {}
+}

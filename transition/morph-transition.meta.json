@@ -1,0 +1,13 @@
+{
+  "name": "Morph Transition",
+  "slug": "morph-transition",
+  "category": "Transition",
+  "subtitle": "Scale-and-fade morph transition for organic scene changes",
+  "description": [
+    "Scene A scales down and fades while Scene B scales up and fades in simultaneously, creating a breathing morph effect. Uses interpolate() for coordinated scale + opacity on both scenes with smooth easing.",
+    "Scale range and timing are configurable. The morph creates a softer, more organic transition than a hard cut \u2014 ideal for mood pieces, abstract content, or artistic videos that want fluid scene changes."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/morph-transition",
+  "timing": {},
+  "props": {}
+}

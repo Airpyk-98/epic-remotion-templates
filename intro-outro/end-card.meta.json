@@ -1,0 +1,13 @@
+{
+  "name": "End Card",
+  "slug": "end-card",
+  "category": "Intro & Outro",
+  "subtitle": "Video outro screen with subscribe CTA and social links",
+  "description": [
+    "Scales up an end-of-video card using spring() with a thank-you heading, subscribe button, social media icon placeholders, and channel name. A ready-made outro scene \u2014 drop it into the final Sequence of any video for a professional sign-off that encourages engagement.",
+    "Heading text, CTA label, social links, and channel name are configurable. An animated border glow adds visual polish. The card is self-contained and composable \u2014 it works as the last scene in any video composition."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/end-card",
+  "timing": {},
+  "props": {}
+}

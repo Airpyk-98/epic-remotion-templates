@@ -1,0 +1,13 @@
+{
+  "name": "Logo Blur Reveal",
+  "slug": "logo-blur-reveal",
+  "category": "Logo & Branding",
+  "subtitle": "Focus-pull blur-to-sharp logo reveal effect",
+  "description": [
+    "Starts with a heavily blurred logo (filter: blur(20px)) that deblurs to sharp (blur(0px)) while fading from 0.3 to 1 opacity using interpolate(). Creates a camera focus-pull reveal effect. Company name appears below after logo is sharp.",
+    "Blur range, fade timing, and reveal speed are configurable. The focus-pull technique mimics real camera behaviour, adding a cinematic feel to brand reveals. Suited for film-style intros, photography brands, or premium content."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/logo-blur-reveal",
+  "timing": {},
+  "props": {}
+}

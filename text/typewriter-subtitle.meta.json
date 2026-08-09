@@ -1,0 +1,13 @@
+{
+  "name": "Typewriter Subtitle",
+  "slug": "typewriter-subtitle",
+  "category": "Text",
+  "subtitle": "Typewriter text effect with cursor for captions and subtitles",
+  "description": [
+    "Renders text one character at a time with a blinking cursor, replicating the classic typewriter effect using useCurrentFrame() and string slicing. Ideal for subtitle overlays, code demonstrations, chatbot-style reveals, or any scene where text should appear as if being typed live.",
+    "Adjust typing speed (characters per frame), cursor style, and text content. The component is a self-contained Remotion scene \u2014 drop it into any Sequence for instant typewriter captions."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/typewriter-subtitle",
+  "timing": {},
+  "props": {}
+}

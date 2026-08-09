@@ -1,0 +1,993 @@
+{
+  "collected_at": "2026-08-09T01:23:55.744740",
+  "source": "React Video Editor MCP",
+  "total_templates": 75,
+  "categories": {
+    "Text": 9,
+    "Background": 9,
+    "Content Animation": 9,
+    "Charts & Data": 3,
+    "Cinematic": 9,
+    "Transition": 9,
+    "Logo & Branding": 9,
+    "Intro & Outro": 9,
+    "Image & Media": 9
+  },
+  "templates": [
+    {
+      "slug": "bubble-pop-text",
+      "name": "Bubble Pop Text",
+      "category": "Text",
+      "subtitle": "Animated bubble pop text scene for programmatic video",
+      "description": [
+        "A composable text scene that renders each character inside a bubble container, then pops them in sequence using useCurrentFrame() and interpolate(). Drop this component into any Sequence to add a playful character-reveal moment to an intro, explainer, or social clip.",
+        "Customise the pop timing, bubble color, and font size through props. The component uses pure Remotion hooks - no external animation libraries - so it renders identically in the browser preview and in server-side video renders."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/bubble-pop-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "popping-text",
+      "name": "Popping Scale Text",
+      "category": "Text",
+      "subtitle": "Spring-based scale pop text animation for video scenes",
+      "description": [
+        "Renders text that scales from 0 to full size with a spring overshoot, giving each word a punchy entrance. Built with spring() and useCurrentFrame() so the physics feel natural and the timing stays frame-accurate across any FPS.",
+        "Use this as a title card, section header, or call-to-action scene. Adjust spring config (damping, mass, stiffness) and font styles through props to match your brand."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/popping-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "floating-bubble-text",
+      "name": "Floating Text Chip",
+      "category": "Text",
+      "subtitle": "Floating label chip animation for overlays and callouts",
+      "description": [
+        "A small text chip that floats upward with a gentle sine-wave wobble, built entirely with useCurrentFrame() and Math.sin(). Ideal for floating labels, callout tags, or ambient text overlays in product demos and explainer videos.",
+        "The chip's float speed, amplitude, and text content are all configurable. Because it uses only Remotion's frame-based math, the animation is fully deterministic and renders consistently in both preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/floating-bubble-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "pulsing-text",
+      "name": "Pulsing Text",
+      "category": "Text",
+      "subtitle": "Looping pulse scale effect for emphasis text in video",
+      "description": [
+        "Applies a continuous scale pulse to text using a sine wave driven by useCurrentFrame(), creating a breathing rhythm that draws attention without overwhelming the scene. Perfect for highlighting key words, prices, or stats that need to stand out.",
+        "Adjust pulse intensity, speed, and color to match your project. The effect loops seamlessly, making it suitable for background text, looping social ads, or any scene that needs subtle continuous motion."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/pulsing-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "glitch-text",
+      "name": "Glitch Text",
+      "category": "Text",
+      "subtitle": "RGB split glitch text effect for tech and gaming videos",
+      "description": [
+        "Creates a digital distortion effect by rendering three offset copies of the text in red, green, and blue channels with randomized displacement driven by useCurrentFrame(). The offsets decay over time, settling into clean readable text \u2014 perfect for tech intros, gaming content, or cyberpunk-themed scenes.",
+        "Control glitch intensity, decay speed, and text content through props. Uses only Remotion hooks and inline styles \u2014 no CSS keyframes or third-party animation libraries \u2014 so it renders identically in preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/glitch-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "animated-text",
+      "name": "Animated Text",
+      "category": "Text",
+      "subtitle": "Character-by-character text reveal for titles and captions",
+      "description": [
+        "Reveals text one character at a time using useCurrentFrame() and interpolate() to control per-character opacity and vertical offset. A versatile building block for title cards, opening sequences, or any scene that needs text to appear progressively.",
+        "Customise reveal speed, direction, font size, and color. The frame-based approach means timing is precise and deterministic, rendering consistently across browser preview and server-side video output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/animated-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "bounce-text",
+      "name": "Bounce Text",
+      "category": "Text",
+      "subtitle": "Spring bounce entrance animation for video titles",
+      "description": [
+        "Drops text in from above with a spring-based bounce using spring() from Remotion, giving titles and headings an energetic entrance. The bounce physics \u2014 overshoot, settle, and damping \u2014 are controlled through spring config for a natural feel.",
+        "Use this for intro titles, section headers, or any moment that needs impact. Compose it inside a Sequence with other scenes for a complete video. Adjustable text, colors, and spring parameters via props."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/bounce-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "slide-text",
+      "name": "Slide Text",
+      "category": "Text",
+      "subtitle": "Directional slide-in text animation for video overlays",
+      "description": [
+        "Slides text into frame from a configurable direction (left, right, top, or bottom) using interpolate() on translateX/translateY with easing. A clean, professional text entrance suitable for lower thirds, captions, chapter markers, or any overlay text.",
+        "Pair with opacity fade for a polished look. The slide distance, duration, and easing are all customisable. Built with pure Remotion hooks for consistent rendering in both preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/slide-text",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "typewriter-subtitle",
+      "name": "Typewriter Subtitle",
+      "category": "Text",
+      "subtitle": "Typewriter text effect with cursor for captions and subtitles",
+      "description": [
+        "Renders text one character at a time with a blinking cursor, replicating the classic typewriter effect using useCurrentFrame() and string slicing. Ideal for subtitle overlays, code demonstrations, chatbot-style reveals, or any scene where text should appear as if being typed live.",
+        "Adjust typing speed (characters per frame), cursor style, and text content. The component is a self-contained Remotion scene \u2014 drop it into any Sequence for instant typewriter captions."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/typewriter-subtitle",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "liquid-wave",
+      "name": "Liquid Wave",
+      "category": "Background",
+      "subtitle": "Animated SVG wave background for video scenes",
+      "description": [
+        "Generates smooth, flowing SVG wave shapes that undulate over time using useCurrentFrame() and Math.sin() at multiple frequencies. Use it as a full-screen background layer, a section divider, or an ambient texture underneath other content.",
+        "Wave colors, amplitude, frequency, and speed are all configurable. The animation loops seamlessly and uses only Remotion hooks \u2014 no CSS animations \u2014 so it renders identically in browser preview and server-side video output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/liquid-wave",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "matrix-rain",
+      "name": "Matrix Rain",
+      "category": "Background",
+      "subtitle": "Falling code rain background effect for tech videos",
+      "description": [
+        "Renders columns of falling characters that cycle through random glyphs each frame, recreating the iconic digital rain effect. Built with useCurrentFrame() and useVideoConfig() for frame-perfect column timing. Use as a full-screen background behind titles, intros, or tech-themed content.",
+        "Adjust character set, column density, fall speed, and color. The effect is fully deterministic \u2014 every frame produces the same output \u2014 making it safe for server-side rendering and reproducible across runs."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/matrix-rain",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "geometric-patterns",
+      "name": "Geometric Patterns",
+      "category": "Background",
+      "subtitle": "Animated geometric shapes background for motion graphics",
+      "description": [
+        "Renders rotating and scaling geometric shapes (circles, triangles, squares) across the canvas using useCurrentFrame() for continuous transformation. Creates abstract, modern backgrounds suitable for brand videos, presentations, or motion graphics overlays.",
+        "Shape count, colors, rotation speed, and scale range are customisable. The animation is purely frame-driven with no CSS keyframes, ensuring consistent output in both preview and rendered video."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/geometric-patterns",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "pixel-transition",
+      "name": "Pixel Transition",
+      "category": "Background",
+      "subtitle": "Pixelated grid reveal transition for scene changes",
+      "description": [
+        "Divides the frame into a grid of pixel blocks that fill in progressively using interpolate(), creating a retro-inspired mosaic reveal. Use between two Sequences as a scene transition, or on its own as a stylised content reveal for gaming, tech, or creative content.",
+        "Customise grid size, fill order, color palette, and transition speed. Built with pure Remotion hooks and inline styles for deterministic rendering across preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/pixel-transition",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "gradient-shift",
+      "name": "Gradient Shift",
+      "category": "Background",
+      "subtitle": "Slowly shifting ambient gradient background for video scenes",
+      "description": [
+        "Renders a full-screen gradient that smoothly shifts colors over time using Math.sin() at different phase offsets on useCurrentFrame(). The gradient cycles through deep blues, purples, and teals for a subtle, ambient background motion.",
+        "Color range, shift speed, and gradient angle are configurable. The slow, continuous motion adds visual life to static scenes without distracting from foreground content. Loops seamlessly for any duration."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/gradient-shift",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "starfield",
+      "name": "Starfield",
+      "category": "Background",
+      "subtitle": "Flying-through-space starfield background for sci-fi and tech",
+      "description": [
+        "Renders ~80 stars as small circles that move outward from the centre of the frame, growing slightly as they approach the edges to simulate flying through space. Star positions use deterministic index-based seeding \u2014 not Math.random() \u2014 for consistent server-side rendering.",
+        "Star count, speed, and size range are configurable. The hyperdrive starfield effect is perfect for sci-fi intros, tech content backgrounds, or any scene that needs a sense of forward motion and depth."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/starfield",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "bokeh-circles",
+      "name": "Bokeh Circles",
+      "category": "Background",
+      "subtitle": "Floating bokeh light circles for dreamy atmospheric backgrounds",
+      "description": [
+        "Renders ~15 soft, semi-transparent circles with radial gradient fills that drift slowly and pulse in size using Math.sin(), simulating out-of-focus camera bokeh. Colors range across soft blues, purples, and teals at 0.1-0.3 opacity.",
+        "Circle count, size range, drift speed, and color palette are configurable. Layer behind any content for an instant dreamy, atmospheric feel \u2014 ideal for music videos, romantic content, or premium brand aesthetics."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/bokeh-circles",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "noise-grain",
+      "name": "Noise Grain",
+      "category": "Background",
+      "subtitle": "Subtle film grain overlay for cinematic texture",
+      "description": [
+        "Renders a grid of tiny cells with per-frame varying opacity using deterministic pseudo-random values based on (index * frame) % prime, creating a subtle flickering film grain effect. Overlay this on any scene to add analog warmth and cinematic texture.",
+        "Grain density, opacity range, and cell size are configurable. The effect is intentionally subtle (0.02-0.08 opacity) to add texture without overwhelming content. Deterministic pseudo-random ensures frame-perfect reproducibility."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/noise-grain",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "grid-pulse",
+      "name": "Grid Pulse",
+      "category": "Background",
+      "subtitle": "Rippling dot grid background for tech and data visuals",
+      "description": [
+        "Renders a grid of dots whose opacity and scale pulse outward from the centre in a ripple wave pattern. Each dot's animation is offset by its distance from centre minus the current frame, creating a smooth expanding wavefront driven by useCurrentFrame().",
+        "Grid density, dot size, ripple speed, and color are configurable. The hypnotic ripple pattern works well as a tech background, data-themed scene, or ambient texture for presentations and product demos."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/grid-pulse",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "card-flip",
+      "name": "Card Flip",
+      "category": "Content Animation",
+      "subtitle": "3D card flip animation for product showcases and reveals",
+      "description": [
+        "Rotates a card 180 degrees on the Y-axis using CSS perspective and rotateY driven by interpolate(), revealing back-face content halfway through. Use it for before/after reveals, product feature highlights, flashcard-style education content, or any scene that needs a dramatic content swap.",
+        "Front and back content are separate React elements, so you can put any layout on either side. Flip speed, perspective depth, and card dimensions are all configurable through props."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/card-flip",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "particle-explosion",
+      "name": "Particle Explosion",
+      "category": "Content Animation",
+      "subtitle": "Burst particle effect for intros and impact moments",
+      "description": [
+        "Spawns a configurable number of particles from a centre point that fly outward with randomised velocity and fade using useCurrentFrame() and interpolate(). Use as a standalone impact moment, a transition punctuation, or layered behind a title for a dramatic entrance.",
+        "Particle count, spread radius, colors, and decay timing are all adjustable. The animation is deterministic \u2014 seeded random values ensure identical output across renders \u2014 making it reliable for server-side video generation."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/particle-explosion",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "sound-wave",
+      "name": "Sound Wave",
+      "category": "Content Animation",
+      "subtitle": "Animated audio waveform visualiser for music and podcast videos",
+      "description": [
+        "Renders a row of vertical bars that oscillate in height using useCurrentFrame() and Math.sin() with per-bar phase offsets, simulating a real-time audio waveform. Use as a visual layer in music videos, podcast intros, or any audio-focused content.",
+        "Bar count, colors, max height, and oscillation speed are configurable. Uses useVideoConfig() for responsive sizing. Pure Remotion hooks ensure the waveform renders identically in preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/sound-wave",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "animated-list",
+      "name": "Animated List",
+      "category": "Content Animation",
+      "subtitle": "Staggered list item entrance for tutorials and presentations",
+      "description": [
+        "Reveals list items one by one with staggered fade-and-slide animations driven by interpolate() and per-item delay offsets. A ready-made scene for feature lists, step-by-step tutorials, agenda slides, or any content that benefits from sequential item reveals.",
+        "List items, stagger delay, slide direction, and styles are all customisable through props. The component is a self-contained Remotion scene that composes cleanly inside any Sequence."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/animated-list",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "countdown-timer",
+      "name": "Countdown Timer",
+      "category": "Content Animation",
+      "subtitle": "Animated 5-4-3-2-1 countdown for intros and launches",
+      "description": [
+        "Renders large numbers counting down from 5 to 1 with spring-based scale animations, followed by a 'GO' reveal. Each number scales up with spring() overshoot, holds briefly, then fades out. A self-contained countdown scene for video intros, product launches, or event teasers.",
+        "Countdown start number, hold duration, and spring config are configurable. The frame-driven approach using Math.floor() ensures each number displays for an exact number of frames regardless of playback environment."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/countdown-timer",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "rotating-carousel",
+      "name": "Rotating Carousel",
+      "category": "Content Animation",
+      "subtitle": "3D rotating card carousel for features and product showcases",
+      "description": [
+        "Rotates four cards through front, side, and back positions using translateX, scale, and opacity driven by useCurrentFrame(), creating a continuous 3D carousel effect. The front card is large and fully opaque while side cards shrink and fade.",
+        "Card content, rotation speed, and card count are configurable. Use for feature highlights, testimonial rotations, product showcases, or any content that benefits from cycling through multiple items in a visually engaging loop."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/rotating-carousel",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "notification-pop",
+      "name": "Notification Pop",
+      "category": "Content Animation",
+      "subtitle": "Animated notification toast stack for app demos and UI scenes",
+      "description": [
+        "Pops in notification toast cards from the right using spring(), with multiple notifications stacking vertically with staggered delays. Each card includes an icon placeholder, title, body text, and a badge counter \u2014 perfect for app demos, feature walkthroughs, or social media UI mockups.",
+        "Notification content, stack count, and spring timing are configurable. The semi-transparent card styling with borders creates a realistic notification look that composites well over any background content."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/notification-pop",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "progress-steps",
+      "name": "Progress Steps",
+      "category": "Content Animation",
+      "subtitle": "Animated step indicator for timelines and process flows",
+      "description": [
+        "Renders a horizontal step indicator with circles connected by lines, where each step fills in sequence using interpolate() \u2014 the circle fills with color, the connecting line draws, and the active step pulses via spring(). Use for project timelines, onboarding flows, or process explanations.",
+        "Step labels, count, and colors are configurable. The sequential animation naturally guides the viewer through each stage, making it ideal for tutorial videos, roadmap presentations, or any content showing a multi-step process."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/progress-steps",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "text-highlight",
+      "name": "Text Highlight",
+      "category": "Content Animation",
+      "subtitle": "Sequential word highlighting for emphasis and callouts",
+      "description": [
+        "Renders a sentence where individual words get highlighted sequentially with a colored background that grows behind each word using interpolate() on width. Previously highlighted words keep their highlight, building up a fully highlighted phrase.",
+        "Words, highlight color, and timing are configurable. Use for key message emphasis, call-to-action reveals, or educational content where specific words need to stand out. The growing highlight creates a marker-pen drawing effect."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/text-highlight",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "circular-progress",
+      "name": "Circular Progress",
+      "category": "Charts & Data",
+      "subtitle": "Animated circular progress ring for KPIs and loading scenes",
+      "description": [
+        "Renders an SVG circle that fills from 0% to a target value using stroke-dashoffset driven by interpolate(), with a percentage number counting up in the centre. Use it for KPI highlights, loading sequences, goal trackers, or any data point that maps to a percentage.",
+        "Target value, ring color, stroke width, and animation duration are configurable. A rotating dot and pulse effect add visual polish. Built with useCurrentFrame() and useVideoConfig() for frame-accurate, deterministic rendering."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/circular-progress",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "line-chart",
+      "name": "Line Chart",
+      "category": "Charts & Data",
+      "subtitle": "Animated SVG line chart for trends and time-series data",
+      "description": [
+        "Draws an SVG polyline from left to right using animated stroke-dashoffset, with data point circles appearing as the line reaches them. Use for revenue trends, user growth, time-series data, or any metric that changes over a continuous axis.",
+        "Data points, line color, point color, axis labels, and chart title are configurable. The drawing animation uses interpolate() for smooth left-to-right reveal, and each data point fades in on a staggered delay for a polished sequential effect."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/line-chart",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "pie-chart",
+      "name": "Pie Chart",
+      "category": "Charts & Data",
+      "subtitle": "Animated SVG pie chart for market share and proportional data",
+      "description": [
+        "Renders SVG circle segments that appear one by one using stroke-dasharray animation driven by interpolate(), building up a complete pie chart. Each segment gets its own color and label. Use for market share breakdowns, budget allocations, survey results, or any proportional data.",
+        "Segment data, colors, and legend labels are configurable. A dark centre circle provides visual balance. The staggered reveal makes each data slice feel intentional \u2014 ideal for presentation videos and data storytelling."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/pie-chart",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "ken-burns",
+      "name": "Ken Burns",
+      "category": "Cinematic",
+      "subtitle": "Pan and zoom image animation for documentaries and slideshows",
+      "description": [
+        "Applies a slow pan-and-zoom (Ken Burns) effect to an image or content layer using interpolate() on scale and translate, creating the signature documentary-style motion. Use it for photo slideshows, historical footage segments, or any scene that needs cinematic image movement.",
+        "Zoom range, pan direction, and animation duration are configurable. The effect is frame-driven and deterministic, producing identical output in browser preview and server-side renders."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/ken-burns",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "zoom-pulse",
+      "name": "Zoom Pulse",
+      "category": "Cinematic",
+      "subtitle": "Rhythmic zoom pulse for emphasis and visual rhythm",
+      "description": [
+        "Applies a rhythmic zoom-in/zoom-out pulse to content using a sine wave on scale driven by useCurrentFrame(), creating a breathing zoom that adds visual rhythm to static content. Use for hero images, product shots, or ambient background motion.",
+        "Pulse speed, intensity, and target content are configurable. The looping animation creates seamless visual motion without requiring camera movement or complex keyframing."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/zoom-pulse",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "parallax-pan",
+      "name": "Parallax Pan",
+      "category": "Cinematic",
+      "subtitle": "Multi-layer parallax scrolling for depth and cinematic feel",
+      "description": [
+        "Moves foreground and background layers at different speeds using interpolate() on translateX, creating a parallax depth effect. The differential motion adds a cinematic sense of depth to flat content, making it ideal for landscape shots, product showcases, or stylised scene transitions.",
+        "Layer speeds, pan direction, and content for each layer are configurable. The animation is frame-driven and deterministic, rendering identically in preview and server-side output."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/parallax-pan",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "camera-shake",
+      "name": "Camera Shake",
+      "category": "Cinematic",
+      "subtitle": "Decaying camera shake for impact moments and dramatic emphasis",
+      "description": [
+        "Shakes the content layer using Math.sin() at multiple frequencies with amplitude that decays to zero via interpolate(), simulating a camera impact. Layer this over any scene to add punch to explosions, title slams, bass drops, or dramatic reveals.",
+        "Initial amplitude, decay speed, and shake frequencies are configurable. The shake is applied as a CSS transform on the content wrapper, so it composites cleanly with any child content. Uses only Remotion hooks - no external physics libraries."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/camera-shake",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "spotlight-reveal",
+      "name": "Spotlight Reveal",
+      "category": "Cinematic",
+      "subtitle": "Expanding circle reveal for dramatic content unveils",
+      "description": [
+        "Reveals content through an expanding circular clip-path that grows from the centre outward using interpolate() on the circle radius. Creates an iris/spotlight effect commonly used in film for dramatic reveals, scene openings, or focusing attention on a key element.",
+        "Reveal speed, final radius, and centre point are configurable. A subtle radial glow at the expanding edge adds polish. The clip-path approach means any content placed inside \u2014 text, images, charts \u2014 gets the reveal treatment automatically."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/spotlight-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "letterbox-reveal",
+      "name": "Letterbox Reveal",
+      "category": "Cinematic",
+      "subtitle": "Cinematic letterbox bars opening to reveal content",
+      "description": [
+        "Black bars covering the full screen retract to cinematic letterbox proportions using interpolate(), revealing the content underneath. The bars animate from 50% coverage each down to ~12%, creating the classic film-opening effect.",
+        "Bar retraction speed and final letterbox ratio are configurable. Use as the opening moment of any video to set a cinematic tone, or pair with title text underneath for a dramatic reveal sequence."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/letterbox-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "film-burn",
+      "name": "Film Burn",
+      "category": "Cinematic",
+      "subtitle": "Warm light leak overlay for vintage film transitions",
+      "description": [
+        "Renders 2-3 overlapping radial gradients in warm tones (orange, amber, white) that shift position and opacity over time using Math.sin(), simulating a film burn / light leak. The effect peaks mid-animation then fades \u2014 ideal for transition punctuation or vintage aesthetics.",
+        "Burn intensity, color warmth, and timing are configurable. The semi-transparent overlay composites on top of any scene content. Use between scenes or layered over footage for an organic, analog-film feel."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/film-burn",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "vignette-pulse",
+      "name": "Vignette Pulse",
+      "category": "Cinematic",
+      "subtitle": "Pulsing vignette overlay for mood and atmosphere",
+      "description": [
+        "Renders a radial-gradient vignette (darkened edges) whose intensity pulses between subtle and strong using Math.sin() on useCurrentFrame(). Layer over any scene to add mood, focus attention toward the centre, or create tension.",
+        "Pulse speed, min/max intensity, and vignette shape are configurable. The component is a pure overlay \u2014 it positions itself absolutely over child content with pointer-events: none, so it composes cleanly with any scene."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/vignette-pulse",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "whip-pan",
+      "name": "Whip Pan",
+      "category": "Cinematic",
+      "subtitle": "Fast horizontal whip pan transition with motion blur",
+      "description": [
+        "Translates content A quickly to the left while content B enters from the right, with horizontal stretch (scaleX) applied during the fast movement to simulate motion blur. Uses interpolate() with tight frame ranges for the snappy whip-pan effect.",
+        "Pan speed and stretch amount are configurable. The whip pan is a high-energy transition suited for action content, fast-paced edits, or any moment that needs abrupt but stylish scene changes."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/whip-pan",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "fade-through-black",
+      "name": "Fade Through Black",
+      "category": "Transition",
+      "subtitle": "Fade-to-black scene transition for clean segment breaks",
+      "description": [
+        "Fades the current scene to full black, then fades the next scene in from black \u2014 the standard cinematic dip-to-black transition. Opacity is driven by interpolate() across two phases: scene A fades out in the first half, scene B fades in in the second half.",
+        "Place this component between two Sequences to create a clean break. Transition duration and midpoint hold time are configurable. The frame-based approach ensures the transition is sample-accurate regardless of playback environment."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/fade-through-black",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "slide-wipe",
+      "name": "Slide Wipe",
+      "category": "Transition",
+      "subtitle": "Spring-driven slide wipe transition between scenes",
+      "description": [
+        "Slides the outgoing scene off-screen to the right using spring() physics, revealing the incoming scene underneath. The spring-based motion gives the wipe a natural, weighted feel rather than a linear slide. Use as a transition between any two Sequences.",
+        "Spring config (damping, stiffness, mass) and slide direction are configurable. The incoming scene is always in position underneath, so the effect works with any content. A composable transition building block for full-length videos."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/slide-wipe",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "cross-dissolve",
+      "name": "Cross Dissolve",
+      "category": "Transition",
+      "subtitle": "Classic cross-fade transition for smooth scene changes",
+      "description": [
+        "Cross-fades between two overlapping scenes by interpolating their opacities in opposite directions \u2014 scene A goes from 1 to 0 while scene B goes from 0 to 1. The simplest and most universally applicable transition in video editing.",
+        "Transition duration is configurable. Both scenes are rendered simultaneously during the dissolve, creating a true cross-fade rather than a dip-to-black. Use between any two Sequences for smooth, professional scene changes."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/cross-dissolve",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "zoom-through",
+      "name": "Zoom Through",
+      "category": "Transition",
+      "subtitle": "Zoom-in/zoom-out transition for immersive scene changes",
+      "description": [
+        "Scene A zooms in (scale 1 to 3 with fade) then Scene B zooms out (scale 3 to 1 with fade in), creating the illusion of flying through Scene A and arriving at Scene B. Uses interpolate() for coordinated scale and opacity.",
+        "Zoom range and timing are configurable. The zoom-through creates a sense of depth and forward motion between scenes \u2014 ideal for travel content, product deep-dives, or any narrative that benefits from a journey metaphor."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/zoom-through",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "clock-wipe",
+      "name": "Clock Wipe",
+      "category": "Transition",
+      "subtitle": "Radial clock-hand wipe transition for creative scene changes",
+      "description": [
+        "A radial wipe that sweeps clockwise like a clock hand using conic-gradient with a sharp colour stop driven by interpolate(). The wipe progressively reveals Scene B underneath as the angle moves from 0 to 360 degrees.",
+        "Wipe direction (clockwise/counter-clockwise) and speed are configurable. The clock wipe is a distinctive transition that draws the eye \u2014 ideal for time-themed content, countdown reveals, or any scene change that wants more personality than a simple cut."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/clock-wipe",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "blinds-transition",
+      "name": "Blinds Transition",
+      "category": "Transition",
+      "subtitle": "Horizontal blinds opening to reveal new content",
+      "description": [
+        "Eight horizontal strips (blinds) rotate open on the X-axis from 0 to 90 degrees with staggered timing \u2014 the top blind opens first, the bottom last \u2014 revealing new content underneath. Uses interpolate() with per-blind delay offsets.",
+        "Blind count, stagger delay, and rotation speed are configurable. The venetian-blind effect is a classic broadcast transition that adds mechanical, structured movement between scenes."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/blinds-transition",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "morph-transition",
+      "name": "Morph Transition",
+      "category": "Transition",
+      "subtitle": "Scale-and-fade morph transition for organic scene changes",
+      "description": [
+        "Scene A scales down and fades while Scene B scales up and fades in simultaneously, creating a breathing morph effect. Uses interpolate() for coordinated scale + opacity on both scenes with smooth easing.",
+        "Scale range and timing are configurable. The morph creates a softer, more organic transition than a hard cut \u2014 ideal for mood pieces, abstract content, or artistic videos that want fluid scene changes."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/morph-transition",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "push-transition",
+      "name": "Push Transition",
+      "category": "Transition",
+      "subtitle": "Push-slide transition where new content pushes old off-screen",
+      "description": [
+        "Scene B pushes Scene A off-screen \u2014 both move together like pages in a book, with Scene A going from 0 to -100% translateX while Scene B comes from 100% to 0. Uses spring() for physics-based push motion.",
+        "Push direction and spring config are configurable. Both scenes are visible simultaneously during the push, creating a connected page-turn feel. A versatile transition for presentations, slideshows, and multi-segment videos."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/push-transition",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "iris-transition",
+      "name": "Iris Transition",
+      "category": "Transition",
+      "subtitle": "Classic circular iris close/open for retro-style transitions",
+      "description": [
+        "A circular iris shrinks to centre on Scene A (radius 75% to 0%), then expands from centre to reveal Scene B (0% to 75%), using clipPath circle() driven by interpolate(). The classic old-film iris transition recreated with modern Remotion hooks.",
+        "Iris speed and centre point are configurable. The two-phase close/open creates a natural scene break \u2014 ideal for cartoon-style content, retro aesthetics, comedic timing, or any video that references classic filmmaking."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/iris-transition",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-fade-reveal",
+      "name": "Logo Fade Reveal",
+      "category": "Logo & Branding",
+      "subtitle": "Fade-and-scale logo entrance for brand intros",
+      "description": [
+        "Fades a logo in while scaling it from 0.8x to 1x using spring() for a subtle, polished brand reveal. A company name or tagline fades in on a slight delay below the logo. Use as the opening or closing frame of any branded video.",
+        "Replace the placeholder logo shape with your own SVG, image, or React component. Spring config, delay timing, and text content are configurable. The spring physics create natural motion that avoids the mechanical feel of linear fades."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-fade-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-spin-reveal",
+      "name": "Logo Spin Reveal",
+      "category": "Logo & Branding",
+      "subtitle": "3D Y-axis spin logo animation for dramatic brand entrances",
+      "description": [
+        "Rotates a logo from 90 degrees (edge-on) to 0 degrees (face-on) on the Y-axis using spring() with CSS perspective, creating a dramatic 3D reveal. Company name text slides up from below after the spin settles.",
+        "Replace the placeholder shape with your logo. Perspective depth, spring config, and text content are configurable. The 3D rotation uses CSS transforms \u2014 no WebGL \u2014 so it works in all rendering environments including server-side."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-spin-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-glitch-reveal",
+      "name": "Logo Glitch Reveal",
+      "category": "Logo & Branding",
+      "subtitle": "Digital glitch logo reveal with RGB split effect",
+      "description": [
+        "Renders three RGB-offset copies of a logo with randomised position displacement that decays to zero using interpolate(), settling into a clean logo. The glitch aesthetic is perfect for tech brands, gaming studios, or any content that wants an edgy, digital-first feel.",
+        "Glitch intensity, decay speed, and final glow effect are configurable. The displacement uses deterministic Math.sin() at different frequencies rather than Math.random(), ensuring frame-accurate reproducibility across renders."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-glitch-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-bounce-drop",
+      "name": "Logo Bounce Drop",
+      "category": "Logo & Branding",
+      "subtitle": "Logo dropping from above with spring bounce landing",
+      "description": [
+        "Drops a logo from above (translateY -200 to 0) with spring() bounce physics and a brief squash-and-stretch on landing (scaleX widens, scaleY compresses). Company name fades in below after the bounce settles.",
+        "Drop height, spring config, and squash intensity are configurable. The playful bounce landing adds personality to brand reveals \u2014 suited for casual brands, gaming content, or any intro that wants energetic motion."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-bounce-drop",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-stroke-draw",
+      "name": "Logo Stroke Draw",
+      "category": "Logo & Branding",
+      "subtitle": "SVG stroke drawing animation for logo line reveals",
+      "description": [
+        "Draws an SVG logo outline (hexagon + inner triangle) by animating stroke-dashoffset from full length to 0 using interpolate(). After the outline completes, the fill fades in. Creates a hand-drawn reveal effect.",
+        "SVG paths, stroke color, draw speed, and fill timing are configurable. The stroke-draw technique works with any SVG shape, making it adaptable to real logo outlines. A premium reveal style suited for clean, modern brands."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-stroke-draw",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-scale-rotate",
+      "name": "Logo Scale Rotate",
+      "category": "Logo & Branding",
+      "subtitle": "Spinning scale entrance for dynamic logo reveals",
+      "description": [
+        "Scales a logo from 0 to 1 while rotating 360 degrees using spring(), creating a dynamic spinning entrance. After settling, a subtle glow pulse using Math.sin() adds ambient life. Company name slides up from below.",
+        "Rotation count, spring config, and glow intensity are configurable. The spin entrance is high-energy and attention-grabbing \u2014 suited for gaming brands, sports content, or any intro that needs maximum visual impact."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-scale-rotate",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-split-reveal",
+      "name": "Logo Split Reveal",
+      "category": "Logo & Branding",
+      "subtitle": "Logo splitting open from centre for dramatic brand reveals",
+      "description": [
+        "Splits a logo into left and right halves that expand outward from the centre using interpolate() on width and translateX, revealing the full logo as the halves separate. Company name fades in below after the reveal.",
+        "Split direction, reveal speed, and logo content are configurable. The curtain-opening effect creates a dramatic, theatrical brand entrance \u2014 suited for premium brands, event intros, or product launches."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-split-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-typewriter",
+      "name": "Logo Typewriter",
+      "category": "Logo & Branding",
+      "subtitle": "Typewriter-style brand name reveal with logo icon",
+      "description": [
+        "Logo icon appears first via spring() scale, then the company name types out letter by letter beside it with a blinking cursor. Combines icon animation with typewriter text for a minimal, clean brand reveal.",
+        "Company name, typing speed, and icon content are configurable. The cursor blinks using Math.floor(frame/15) % 2 for a natural rhythm. Suited for tech brands, developer tools, or any brand that wants a clean, code-inspired aesthetic."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-typewriter",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "logo-blur-reveal",
+      "name": "Logo Blur Reveal",
+      "category": "Logo & Branding",
+      "subtitle": "Focus-pull blur-to-sharp logo reveal effect",
+      "description": [
+        "Starts with a heavily blurred logo (filter: blur(20px)) that deblurs to sharp (blur(0px)) while fading from 0.3 to 1 opacity using interpolate(). Creates a camera focus-pull reveal effect. Company name appears below after logo is sharp.",
+        "Blur range, fade timing, and reveal speed are configurable. The focus-pull technique mimics real camera behaviour, adding a cinematic feel to brand reveals. Suited for film-style intros, photography brands, or premium content."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/logo-blur-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "cinematic-title-intro",
+      "name": "Cinematic Title Intro",
+      "category": "Intro & Outro",
+      "subtitle": "Animated title card with growing underline for video openings",
+      "description": [
+        "Springs a title from below into position using spring(), then grows a gradient underline from left to right using interpolate() on width. A subtitle fades in with a delay. A complete, self-contained intro scene ready to be placed at the start of any video Sequence.",
+        "Title text, subtitle, underline gradient colors, and spring config are configurable. The three-phase animation (title entrance, underline grow, subtitle fade) creates a professional opening cadence without any additional composition work."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/cinematic-title-intro",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "lower-third",
+      "name": "Lower Third",
+      "category": "Intro & Outro",
+      "subtitle": "Broadcast-style lower third overlay with name and title",
+      "description": [
+        "Slides a news-style name/title bar in from the left at the bottom third of the screen using spring() on translateX. An accent line slides in first, followed by the main bar with a blue left-edge highlight. Use for speaker identification, interview labels, or any informational overlay.",
+        "Name, title, accent color, and bar styling are configurable. The component positions itself at the bottom of the frame, making it a true overlay \u2014 layer it on top of any existing scene content without layout changes."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/lower-third",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "end-card",
+      "name": "End Card",
+      "category": "Intro & Outro",
+      "subtitle": "Video outro screen with subscribe CTA and social links",
+      "description": [
+        "Scales up an end-of-video card using spring() with a thank-you heading, subscribe button, social media icon placeholders, and channel name. A ready-made outro scene \u2014 drop it into the final Sequence of any video for a professional sign-off that encourages engagement.",
+        "Heading text, CTA label, social links, and channel name are configurable. An animated border glow adds visual polish. The card is self-contained and composable \u2014 it works as the last scene in any video composition."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/end-card",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "chapter-title",
+      "name": "Chapter Title",
+      "category": "Intro & Outro",
+      "subtitle": "Animated chapter title card for episodic and long-form video",
+      "description": [
+        "Renders 'Chapter 1' with a large number that scales in via spring(), a subtitle that fades in below, and thin horizontal lines that extend outward from centre using interpolate() on width. A clean, editorial chapter-break scene.",
+        "Chapter number, subtitle text, and line styling are configurable. Use between major sections of long-form video, course content, podcast episodes, or any serial content that benefits from clear segment markers."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/chapter-title",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "quote-card",
+      "name": "Quote Card",
+      "category": "Intro & Outro",
+      "subtitle": "Animated quotation card with attribution for video scenes",
+      "description": [
+        "Renders a large opening quotation mark that fades in first, followed by quote text with a fade reveal, then an attribution line that slides in from the right. Creates an elegant, editorial quote moment.",
+        "Quote text, attribution, and styling are configurable. Use for inspirational moments, testimonial segments, expert quotes, or any video that needs a pause for a meaningful statement."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/quote-card",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "credits-roll",
+      "name": "Credits Roll",
+      "category": "Intro & Outro",
+      "subtitle": "Scrolling movie-style credits for video outros",
+      "description": [
+        "Scrolls role/name pairs upward like movie end credits using translateY driven by useCurrentFrame(). Text fades at the top and bottom edges for clean entry/exit. Centered layout with roles in blue/gray and names in white.",
+        "Credit entries, scroll speed, and text styles are configurable. Use as the final scene of any video that credits contributors, or adapt for scrolling announcements, changelog reveals, or any long-list content."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/credits-roll",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "countdown-intro",
+      "name": "Countdown Intro",
+      "category": "Intro & Outro",
+      "subtitle": "Circular countdown ring with 3-2-1-GO for video openings",
+      "description": [
+        "Renders an SVG countdown ring that depletes as numbers 3, 2, 1 count down, followed by a 'GO!' pop using spring() scale. The ring uses stroke-dasharray that reduces per second, driven by useCurrentFrame() and Math.floor().",
+        "Countdown start, ring colors, and GO text are configurable. A focused, minimal countdown scene that builds anticipation \u2014 suited for race starts, challenge videos, tutorial openings, or any content that benefits from a dramatic lead-in."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/countdown-intro",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "title-split",
+      "name": "Title Split",
+      "category": "Intro & Outro",
+      "subtitle": "Split-text title card with outline and fill typography",
+      "description": [
+        "Splits a title into top and bottom halves \u2014 the top slides down, the bottom slides up using spring(), meeting in centre. Top text is rendered in outline style (border, no fill), bottom in filled white, creating a typographic contrast.",
+        "Top text, bottom text, and spring config are configurable. The split-and-meet animation with mixed typography creates a bold, modern intro card suited for creative content, fashion, music videos, or any brand-forward opening."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/title-split",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "subscribe-reminder",
+      "name": "Subscribe Reminder",
+      "category": "Intro & Outro",
+      "subtitle": "Floating subscribe overlay for mid-video engagement prompts",
+      "description": [
+        "Slides a small pill-shaped overlay card in from the bottom-right corner using spring(), containing a bell icon, 'Subscribe' text, and channel name. The bell icon pulses for attention. Styled as a YouTube-style floating reminder.",
+        "Text, position, and animation timing are configurable. Use as a mid-video overlay to prompt engagement without interrupting the main content flow. The small, unobtrusive design composites cleanly over any scene."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/subscribe-reminder",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "split-screen",
+      "name": "Split Screen",
+      "category": "Image & Media",
+      "subtitle": "Two-panel split screen layout for comparisons and dual content",
+      "description": [
+        "Slides two panels in from opposite sides using spring() to meet in the centre, with a gradient divider line fading in after they settle. Use for side-by-side comparisons, dual perspectives, before/after reveals, or any layout that needs two equal content areas.",
+        "Panel content, background colors, and divider style are configurable. Each panel is an independent container, so you can nest any React content inside \u2014 text, images, charts, or other Remotion components."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/split-screen",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "photo-stack",
+      "name": "Photo Stack",
+      "category": "Image & Media",
+      "subtitle": "Stacked photo reveal with rotation offsets for galleries",
+      "description": [
+        "Reveals three overlapping photo frames one at a time using staggered spring() animations, each with a slight rotation offset (-5, 0, +5 degrees) for a casual stacked-photos look. Use for image galleries, portfolio highlights, or team introductions.",
+        "Frame count, rotation angles, image content, and reveal timing are configurable. White borders and drop shadows create depth. The sequential reveal builds visual interest as each photo lands on the stack."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/photo-stack",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "image-zoom-reveal",
+      "name": "Image Zoom Reveal",
+      "category": "Image & Media",
+      "subtitle": "Zoom-out focus-pull reveal for hero images and featured content",
+      "description": [
+        "Content starts zoomed in (scale 2) and blurred (filter: blur(10px)), then zooms out to normal (scale 1) and deblurs to sharp using interpolate(). Creates a dramatic focus-pull zoom reveal for hero images or featured content.",
+        "Zoom range, blur intensity, and reveal speed are configurable. The combined zoom + deblur mimics a camera rack-focus, adding cinematic depth to any image or content reveal moment."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/image-zoom-reveal",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "gallery-grid",
+      "name": "Gallery Grid",
+      "category": "Image & Media",
+      "subtitle": "Staggered 2x3 image grid reveal for portfolio and product showcase",
+      "description": [
+        "Renders a 2x3 grid of image placeholders that appear with staggered spring() animations \u2014 top-left first, bottom-right last. Each cell scales up from 0.8 to 1 with different gradient colors for visual variety.",
+        "Grid dimensions, stagger timing, and cell content are configurable. Use for portfolio showcases, product line reveals, team introductions, or any content that presents multiple items in an organised grid layout."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/gallery-grid",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "polaroid-frame",
+      "name": "Polaroid Frame",
+      "category": "Image & Media",
+      "subtitle": "Polaroid-style photo frame with drop-in animation",
+      "description": [
+        "Drops a single image inside a Polaroid-style white frame using spring(), landing with a slight rotation (-3 degrees). The thick white bottom border and drop shadow create an authentic instant-photo look. Caption text appears below the image area.",
+        "Caption text, rotation angle, and frame proportions are configurable. Use for photo memories, travel moments, throwback segments, or any content that benefits from a nostalgic, physical-photo aesthetic."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/polaroid-frame",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "image-carousel",
+      "name": "Image Carousel",
+      "category": "Image & Media",
+      "subtitle": "Horizontal sliding image carousel with centre focus",
+      "description": [
+        "Three images slide horizontally with the centre image large and fully visible while side images are smaller and faded. Images shift position continuously using interpolate() on translateX, creating a looping carousel effect.",
+        "Image count, slide speed, and content are configurable. Use for product showcases, portfolio scrolls, or any content that needs to cycle through multiple items with a clear centre-stage focus."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/image-carousel",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "picture-in-picture",
+      "name": "Picture in Picture",
+      "category": "Image & Media",
+      "subtitle": "PiP overlay layout for tutorials and video calls",
+      "description": [
+        "Renders a large main content area with a small overlay frame in the bottom-right corner that springs in using spring(). The PiP frame has a border and shadow for visual separation. Classic picture-in-picture layout.",
+        "PiP size, position, and content are configurable. Use for tutorial layouts (code + speaker), video call recordings, gameplay with facecam, or any content that needs a secondary view overlaid on the primary scene."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/picture-in-picture",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "image-comparison-slider",
+      "name": "Image Comparison Slider",
+      "category": "Image & Media",
+      "subtitle": "Before/after sliding comparison for visual transformations",
+      "description": [
+        "Renders a before/after comparison with a vertical divider that sweeps from left to right using interpolate(). The left side shows 'Before' content (desaturated) and the right shows 'After' content (vibrant). A circular handle rides the divider line.",
+        "Before/after content, divider speed, and styling are configurable. Use for photo editing demos, design iterations, renovation reveals, or any visual transformation that benefits from a direct side-by-side comparison."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/image-comparison-slider",
+      "timing": {},
+      "props": {}
+    },
+    {
+      "slug": "masonry-gallery",
+      "name": "Masonry Gallery",
+      "category": "Image & Media",
+      "subtitle": "Staggered masonry grid layout for dynamic image galleries",
+      "description": [
+        "Renders a 3-column masonry layout with blocks of varying heights that appear with staggered spring() animations. Each block uses a different gradient color from the palette for visual variety. The staggered heights create a Pinterest-style organic grid.",
+        "Block count, column count, and content are configurable. Use for portfolio galleries, mood boards, inspiration collections, or any content that presents many visual items in a dynamic, non-uniform grid."
+      ],
+      "page": "https://www.reactvideoeditor.com/remotion-templates/masonry-gallery",
+      "timing": {},
+      "props": {}
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Pie Chart",
+  "slug": "pie-chart",
+  "category": "Charts & Data",
+  "subtitle": "Animated SVG pie chart for market share and proportional data",
+  "description": [
+    "Renders SVG circle segments that appear one by one using stroke-dasharray animation driven by interpolate(), building up a complete pie chart. Each segment gets its own color and label. Use for market share breakdowns, budget allocations, survey results, or any proportional data.",
+    "Segment data, colors, and legend labels are configurable. A dark centre circle provides visual balance. The staggered reveal makes each data slice feel intentional \u2014 ideal for presentation videos and data storytelling."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/pie-chart",
+  "timing": {},
+  "props": {}
+}

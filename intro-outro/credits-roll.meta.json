@@ -1,0 +1,13 @@
+{
+  "name": "Credits Roll",
+  "slug": "credits-roll",
+  "category": "Intro & Outro",
+  "subtitle": "Scrolling movie-style credits for video outros",
+  "description": [
+    "Scrolls role/name pairs upward like movie end credits using translateY driven by useCurrentFrame(). Text fades at the top and bottom edges for clean entry/exit. Centered layout with roles in blue/gray and names in white.",
+    "Credit entries, scroll speed, and text styles are configurable. Use as the final scene of any video that credits contributors, or adapt for scrolling announcements, changelog reveals, or any long-list content."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/credits-roll",
+  "timing": {},
+  "props": {}
+}

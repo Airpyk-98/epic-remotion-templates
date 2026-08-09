@@ -1,0 +1,13 @@
+{
+  "name": "Polaroid Frame",
+  "slug": "polaroid-frame",
+  "category": "Image & Media",
+  "subtitle": "Polaroid-style photo frame with drop-in animation",
+  "description": [
+    "Drops a single image inside a Polaroid-style white frame using spring(), landing with a slight rotation (-3 degrees). The thick white bottom border and drop shadow create an authentic instant-photo look. Caption text appears below the image area.",
+    "Caption text, rotation angle, and frame proportions are configurable. Use for photo memories, travel moments, throwback segments, or any content that benefits from a nostalgic, physical-photo aesthetic."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/polaroid-frame",
+  "timing": {},
+  "props": {}
+}

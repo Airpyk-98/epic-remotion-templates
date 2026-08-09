@@ -1,0 +1,13 @@
+{
+  "name": "Blinds Transition",
+  "slug": "blinds-transition",
+  "category": "Transition",
+  "subtitle": "Horizontal blinds opening to reveal new content",
+  "description": [
+    "Eight horizontal strips (blinds) rotate open on the X-axis from 0 to 90 degrees with staggered timing \u2014 the top blind opens first, the bottom last \u2014 revealing new content underneath. Uses interpolate() with per-blind delay offsets.",
+    "Blind count, stagger delay, and rotation speed are configurable. The venetian-blind effect is a classic broadcast transition that adds mechanical, structured movement between scenes."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/blinds-transition",
+  "timing": {},
+  "props": {}
+}

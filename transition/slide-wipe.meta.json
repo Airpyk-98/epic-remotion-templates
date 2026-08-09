@@ -1,0 +1,13 @@
+{
+  "name": "Slide Wipe",
+  "slug": "slide-wipe",
+  "category": "Transition",
+  "subtitle": "Spring-driven slide wipe transition between scenes",
+  "description": [
+    "Slides the outgoing scene off-screen to the right using spring() physics, revealing the incoming scene underneath. The spring-based motion gives the wipe a natural, weighted feel rather than a linear slide. Use as a transition between any two Sequences.",
+    "Spring config (damping, stiffness, mass) and slide direction are configurable. The incoming scene is always in position underneath, so the effect works with any content. A composable transition building block for full-length videos."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/slide-wipe",
+  "timing": {},
+  "props": {}
+}

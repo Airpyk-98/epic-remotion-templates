@@ -1,0 +1,13 @@
+{
+  "name": "Ken Burns",
+  "slug": "ken-burns",
+  "category": "Cinematic",
+  "subtitle": "Pan and zoom image animation for documentaries and slideshows",
+  "description": [
+    "Applies a slow pan-and-zoom (Ken Burns) effect to an image or content layer using interpolate() on scale and translate, creating the signature documentary-style motion. Use it for photo slideshows, historical footage segments, or any scene that needs cinematic image movement.",
+    "Zoom range, pan direction, and animation duration are configurable. The effect is frame-driven and deterministic, producing identical output in browser preview and server-side renders."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/ken-burns",
+  "timing": {},
+  "props": {}
+}

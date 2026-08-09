@@ -1,0 +1,13 @@
+{
+  "name": "Notification Pop",
+  "slug": "notification-pop",
+  "category": "Content Animation",
+  "subtitle": "Animated notification toast stack for app demos and UI scenes",
+  "description": [
+    "Pops in notification toast cards from the right using spring(), with multiple notifications stacking vertically with staggered delays. Each card includes an icon placeholder, title, body text, and a badge counter \u2014 perfect for app demos, feature walkthroughs, or social media UI mockups.",
+    "Notification content, stack count, and spring timing are configurable. The semi-transparent card styling with borders creates a realistic notification look that composites well over any background content."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/notification-pop",
+  "timing": {},
+  "props": {}
+}

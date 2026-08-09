@@ -1,0 +1,13 @@
+{
+  "name": "Particle Explosion",
+  "slug": "particle-explosion",
+  "category": "Content Animation",
+  "subtitle": "Burst particle effect for intros and impact moments",
+  "description": [
+    "Spawns a configurable number of particles from a centre point that fly outward with randomised velocity and fade using useCurrentFrame() and interpolate(). Use as a standalone impact moment, a transition punctuation, or layered behind a title for a dramatic entrance.",
+    "Particle count, spread radius, colors, and decay timing are all adjustable. The animation is deterministic \u2014 seeded random values ensure identical output across renders \u2014 making it reliable for server-side video generation."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/particle-explosion",
+  "timing": {},
+  "props": {}
+}

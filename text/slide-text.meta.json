@@ -1,0 +1,13 @@
+{
+  "name": "Slide Text",
+  "slug": "slide-text",
+  "category": "Text",
+  "subtitle": "Directional slide-in text animation for video overlays",
+  "description": [
+    "Slides text into frame from a configurable direction (left, right, top, or bottom) using interpolate() on translateX/translateY with easing. A clean, professional text entrance suitable for lower thirds, captions, chapter markers, or any overlay text.",
+    "Pair with opacity fade for a polished look. The slide distance, duration, and easing are all customisable. Built with pure Remotion hooks for consistent rendering in both preview and server-side output."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/slide-text",
+  "timing": {},
+  "props": {}
+}

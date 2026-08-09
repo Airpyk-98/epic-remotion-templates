@@ -1,0 +1,13 @@
+{
+  "name": "Countdown Timer",
+  "slug": "countdown-timer",
+  "category": "Content Animation",
+  "subtitle": "Animated 5-4-3-2-1 countdown for intros and launches",
+  "description": [
+    "Renders large numbers counting down from 5 to 1 with spring-based scale animations, followed by a 'GO' reveal. Each number scales up with spring() overshoot, holds briefly, then fades out. A self-contained countdown scene for video intros, product launches, or event teasers.",
+    "Countdown start number, hold duration, and spring config are configurable. The frame-driven approach using Math.floor() ensures each number displays for an exact number of frames regardless of playback environment."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/countdown-timer",
+  "timing": {},
+  "props": {}
+}

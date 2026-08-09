@@ -1,0 +1,13 @@
+{
+  "name": "Grid Pulse",
+  "slug": "grid-pulse",
+  "category": "Background",
+  "subtitle": "Rippling dot grid background for tech and data visuals",
+  "description": [
+    "Renders a grid of dots whose opacity and scale pulse outward from the centre in a ripple wave pattern. Each dot's animation is offset by its distance from centre minus the current frame, creating a smooth expanding wavefront driven by useCurrentFrame().",
+    "Grid density, dot size, ripple speed, and color are configurable. The hypnotic ripple pattern works well as a tech background, data-themed scene, or ambient texture for presentations and product demos."
+  ],
+  "page": "https://www.reactvideoeditor.com/remotion-templates/grid-pulse",
+  "timing": {},
+  "props": {}
+}
